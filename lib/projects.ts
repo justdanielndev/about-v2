@@ -22,10 +22,11 @@ export const projects: ProjectEntry[] = [
     polaroids: ["/nix1.jpg", "/nix-umbriel-reveal.jpg", "/nix-aria-reveal.jpg", "/nix-zarka-reveal.jpg"],
     content: `
 <img src="/nix-entertainment-banner.jpg" alt="${getImageCaption("/nix-entertainment-banner.jpg")}" class="project-banner" />
-<p><a href="https://nixentertainment.com" target="_blank" rel="noopener">Nix Entertainment</a> is an indie media (animation, games and other categories) studio I founded in 2023. It started as Nix Media doing client work, and as we grew and started working on our own content we rebranded (read more about the process <a href="/work/new-nix">here</a>).</p>
-<p>Our team is composed of four volunteers and freelancers who we hire per-project, like our artist Daniel Matui who does most of the illustration work. We're funded by donations and we prefer quality over speed, so we might be a bit slower than what you're used to.</p>
+<p><a href="https://nixentertainment.com" target="_blank" rel="noopener">Nix Entertainment</a> is an indie media (animation, games and other categories) studio I founded in 2024. It started as Nix Media doing client work, and as we grew and started working on our own content we rebranded (read more about the process <a href="/work/new-nix">here</a>).</p>
+<p>Our team is composed of freelancers who we hire per-project (like our artist Daniel Matui, who does most of the illustration work), as well as in-house members. We're funded by donations and we prefer quality over speed, so we might be a bit slower than what you're used to.</p>
 <p>Our first and current animated series is <a href="https://nixentertainment.com/shadowborne-chronicles" target="_blank" rel="noopener">Shadowborne Chronicles</a>, a dark fantasy story following Umbriel and Aria, two (reluctant) travel companions on a journey to fight against Zarka, the leader of the Shadow Lieutenants. All eight episodes of Season One are drafted and four are fully written.</p>
-<p>Nothing we make uses generative AI. It looks bad, it can't hold consistency, and it's expensive for the "slop" it makes. But more importantly, we believe if you let AI do your creative work it means you don't care about the project.</p>
+<p>Nothing we make uses <b>generative</b> AI. It looks bad, it can't hold consistency, and it's an expensive tool to simply make "slop". But more importantly, we believe if you let AI do your creative work it means you don't care about the project.</p>
+<p>That doesn't mean, though, that we're against AI itself. We have built our own pipelines to support our team, like an engine that detects AI-generated content and internal tooling that automates the repetitive and non-creative parts of production. AI should protect and help creators, not replace them.</p>
     `.trim()
   },
   {
